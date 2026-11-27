@@ -22,6 +22,8 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na FATEC e atualmente es
   
   ### 🛠️ Tecnologias & Ferramentas
   <div>
+    <img src="https://skillicons.dev/icons?i=php" height="40" alt="php logo" />
+    <img width="12" />
     <img src="https://skillicons.dev/icons?i=cs" height="40" alt="csharp logo" />
     <img width="12" />
     <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt="dotnet logo" />
@@ -34,6 +36,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na FATEC e atualmente es
     <img width="12" />
     <img src="https://skillicons.dev/icons?i=git" height="40" alt="git logo" />
     <img width="12" />
+    
   </div>
 
 </div>
